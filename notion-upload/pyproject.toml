@@ -3,13 +3,13 @@ name = "notion-upload"
 version = "0.1.0"
 description = "Upload Notion block JSON to the Notion API, handling media and nesting limits"
 requires-python = ">=3.11"
-dependencies = ["httpx>=0.27"]
+dependencies = ["httpx>=0.29.0"]
 
 [project.scripts]
 notion-upload = "notion_upload.cli:run"
 
 [dependency-groups]
-dev = ["pytest>=8", "hypothesis>=6.170.12", "ruff>=0.17.3"]
+dev = ["pytest>=9.2.0", "hypothesis>=6.170.24", "ruff>=0.17.6"]
 
 [build-system]
 requires = ["hatchling"]
