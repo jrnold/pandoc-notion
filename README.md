@@ -1,6 +1,9 @@
 # Pandoc Notion Filters
 
+[![test](https://github.com/jrnold/pandoc-notion/actions/workflows/test.yml/badge.svg)](https://github.com/jrnold/pandoc-notion/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**Status: active.** Maintained and changing.
 
 Pandoc custom readers and writers for the two formats Notion's APIs speak:
 [Notion Flavored Markdown][nfm] (NFM), the enhanced markdown dialect of the
